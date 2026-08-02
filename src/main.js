@@ -53,7 +53,7 @@ document.querySelector("#app").innerHTML = `
         <input class="search" type="text" id="search" placeholder="Search (Mars, Moon, Galaxy...)">
         <br>
         <button id="searchBtn">Search</button>
-        <img src="/public/rocket.svg" width="40%; margin-left=" 10px"">
+        <img src="/rocket.svg" width="40%; margin-left=" 10px"">
     </div>
     <div id="gallery-dialog" class="dialog">
 
