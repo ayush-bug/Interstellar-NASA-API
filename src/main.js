@@ -1,3 +1,4 @@
+import rocket from "/rocket.svg";
 const API_KEY = import.meta.env.VITE_NASA_API_KEY;
 
 document.querySelector("#app").innerHTML = "<p>loading...</p>";
@@ -53,7 +54,7 @@ document.querySelector("#app").innerHTML = `
         <input class="search" type="text" id="search" placeholder="Search (Mars, Moon, Galaxy...)">
         <br>
         <button id="searchBtn">Search</button>
-        <img src="/rocket.svg" width="40%; margin-left=" 10px"">
+        <img src="${rocket}" width="40%; margin-left=" 10px"">
     </div>
     <div id="gallery-dialog" class="dialog">
 
